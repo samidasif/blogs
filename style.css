@@ -1,0 +1,28 @@
+@font-face{
+   font-family: 'Redressed';
+   src:url('./font1/Redressed-Regular.ttf')
+}
+*{
+   font-family : 'Redressed';
+   color: rgb(48, 36, 20);
+   background-color: burlywood;
+}
+@font-face{
+   font-family: 'Roboto';
+   src:url('./font1/Roboto-VariableFont_wdth\,wght.ttf')
+}
+h1{ font-family: 'Roboto';
+
+}
+ul li a{
+   color: brown;
+   background-color: #E2B59A;
+}
+p{
+   background-color: #FFE1AF;
+   color: #B77466;
+}
+h2{
+   color: brown;
+}
+
